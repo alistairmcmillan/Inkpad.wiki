@@ -1,6 +1,6 @@
 ##Forks/Clones
 
-| Name | Developer | In store? | Source released? | Price? |
+| Name | Developer | In store | Source released | Price |
 |------|-----------|-----------|------------------|--------|
 | inkPad 2 | voisvous | [YES](https://itunes.apple.com/gb/app/inkpad-2/id988700301?mt=8) | [YES](https://code.csdn.net/voisvous/inkpad2) | £2.29 |
 | [Inkpad](http://inkpad.envoza.com) | [Envoza](http://inkpad.envoza.com) | [YES](https://itunes.apple.com/gb/app/inkpad-vector-design-illustration/id1057007769?mt=8) | ??? | £1.49 |
