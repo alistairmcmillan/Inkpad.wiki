@@ -11,3 +11,4 @@
 | Vector PaintPad | Inna Yunisova | [YES](https://itunes.apple.com/gb/app/vector-paintpad-vektornyj/id989769728?mt=8) | ??? | £0.79 |
 | Vectornator | [VWAS Studios](http://vwas.cf) | [YES](https://itunes.apple.com/gb/app/vectornator-illustration-design/id946535001?mt=8) | [NO](https://twitter.com/DanilaVladi/status/696738063460999168) | £0.79 |
 | Skribl | Richard Shulman | [YES](https://itunes.apple.com/gb/app/skribl/id736198913?mt=8) | [NO](http://www.skriblapp.com/wait-isnt-inkpad/) | £0.79 |
+| Inkbot | Amit Chaudhary | [YES](https://itunes.apple.com/gb/app/inkbot-inspiring-vector-graphics/id765099322?mt=8) | [YES](https://github.com/amitch001/Inkbot-) | £3.99 |
