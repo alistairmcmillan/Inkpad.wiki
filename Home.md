@@ -3,7 +3,7 @@
 | Name | Developer | In store | Source released | Last Updated | Price |
 |------|-----------|----------|-----------------|--------------|-------|
 | inkPad 2 | voisvous/Stone Studio Co | [YES](https://itunes.apple.com/gb/app/inkpad-2/id988700301?mt=8) | [YES](https://code.csdn.net/voisvous/inkpad2) | 26 November 2015 | £2.29 |
-| [Inkpad](http://inkpad.envoza.com) | [Envoza](http://inkpad.envoza.com) | [YES](https://itunes.apple.com/gb/app/inkpad-vector-design-illustration/id1057007769?mt=8) | ??? | 29 January 2016 | £1.49 |
+| [Inkpad](http://inkpad.envoza.com) | [Envoza](http://inkpad.envoza.com) | [YES](https://itunes.apple.com/gb/app/inkpad-vector-design-illustration/id1057007769?mt=8) | ??? | 3 March 2016 | £1.49 |
 | Inkpad Pro | [MJDC Software/Daniel Dugan](http://www.mjdcsoftware.com/) | [YES](https://itunes.apple.com/gb/app/inkpad-pro/id939821296?mt=8) | [NO](https://github.com/michaeldugan/Inkpad-Pro/issues/1) | 22 February 2016 | £0.79 |
 | Drawing InkPad | [PowerSky Studios/AnQuan Wang](http://www.59186618.com) | [YES](https://itunes.apple.com/gb/app/drawing-inkpad/id1073403094?mt=8) | ??? | 14 January 2016 | £2.29 |
 | Inkbot | Aram Miquel/John Ciocca | [YES](https://itunes.apple.com/gb/app/inkbot/id963511307?mt=8) | ??? | 18 February 2015 | £0.79 |
